@@ -1,0 +1,13 @@
+# Operating system files
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+.Trash-*
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
